@@ -1,9 +1,5 @@
 # Laboratório de Ataques de Força Bruta: Kali Linux & Metasploitable 2
 
-![Ambiente](https://shields.io)
-![Atacante](https://shields.io)
-![Alvo](https://shields.io)
-
 > **Aviso Legal:** Este projeto foi desenvolvido estritamente para fins educacionais em um ambiente de laboratório isolado e controlado. Nunca execute técnicas de intrusão em sistemas sem autorização explícita.
 
 ## 📋 Objetivo do Projeto
